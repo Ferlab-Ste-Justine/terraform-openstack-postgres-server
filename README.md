@@ -103,3 +103,4 @@ This module takes the following variables as input:
   - **vault_address**: Endpoint to use to talk to vault.
   - **vault_ca_cert**: CA certificate to use to validate vault's certificate.
 - **install_dependencies**: Whether cloud-init should install external dependencies (should be set to false if you already provide an image with the external dependencies built-in).
+- **apt_automated_updates**: Whether to keep services that auto-update apt packages enabled (usually security patches on Ubuntu, though note that it includes postgres). Defaults to false.

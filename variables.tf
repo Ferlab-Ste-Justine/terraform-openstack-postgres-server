@@ -287,3 +287,9 @@ variable "install_dependencies" {
   type = bool
   default = true
 }
+
+variable "apt_automated_updates" {
+  description = "Whether to automatically update apt dependencies (including postgres). "
+  type        = bool
+  default     = false
+}
